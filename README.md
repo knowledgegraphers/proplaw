@@ -3,7 +3,7 @@
 **AI-native property regulation guidance for German homeowners.**
 
 ---
-> Forked from a four-person team capstone (neuefische x SPICED AI Project Manager program). Original repo: [knowledgegraphers/proplaw](https://github.com/knowledgegraphers/proplaw). I served as Product Manager, from problem definition to production-ready prototype. Internally, the codebase uses the working title `propra` as the Python package name.
+> Built by a four-person team in the neuefische × SPICED AI Project Manager programme (capstone, 2026), with a rotating project lead. Internally, the codebase uses the working title `propra` as the Python package name.
 
 ## What is PropLaw?
 
@@ -95,8 +95,8 @@ propra/
 
 ```bash
 # Clone the repo
-git clone https://github.com/SebastiansJourney/PropLaw.git
-cd PropLaw
+git clone https://github.com/knowledgegraphers/proplaw.git
+cd proplaw
 
 # Create and activate a virtual environment
 python -m venv .venv
